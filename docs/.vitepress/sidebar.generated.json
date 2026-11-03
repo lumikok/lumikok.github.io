@@ -101,6 +101,10 @@
             {
               "text": "神经网络前向与反向传播",
               "link": "/contents/notes/ai/deep-learning/01_神经网络前向与反向传播"
+            },
+            {
+              "text": "泛化诊断与学习曲线",
+              "link": "/contents/notes/ai/deep-learning/02_泛化诊断与学习曲线"
             }
           ]
         },
@@ -802,6 +806,16 @@
             {
               "text": "Python 类方法与资源管理",
               "link": "/contents/notes/languages/python/07_类方法与资源管理"
+            },
+            {
+              "text": "常用库",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Matplotlib基础绘图",
+                  "link": "/contents/notes/languages/python/libraries/01_Matplotlib基础绘图"
+                }
+              ]
             },
             {
               "text": "HTTP 请求与 JSON 数据转换",
