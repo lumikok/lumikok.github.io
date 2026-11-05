@@ -135,6 +135,14 @@
             {
               "text": "错误分析与特征对照",
               "link": "/contents/notes/ai/machine-learning/06_错误分析与特征对照"
+            },
+            {
+              "text": "L2正则化",
+              "link": "/contents/notes/ai/machine-learning/07_L2正则化"
+            },
+            {
+              "text": "分类指标与阈值选择",
+              "link": "/contents/notes/ai/machine-learning/08_分类指标与阈值选择"
             }
           ]
         }
