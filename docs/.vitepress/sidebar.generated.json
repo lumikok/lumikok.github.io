@@ -303,6 +303,10 @@
               ]
             },
             {
+              "text": "并查集",
+              "link": "/contents/notes/algorithms/data-structures/并查集"
+            },
+            {
               "text": "有序集合与邻居查询",
               "link": "/contents/notes/algorithms/data-structures/有序集合"
             }

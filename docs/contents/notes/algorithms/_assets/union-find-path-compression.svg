@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="290" viewBox="0 0 800 290" role="img" aria-labelledby="title desc">
+  <title id="title">路径压缩改变父指针，不改变集合</title>
+  <desc id="desc">左图四指向三，三与二指向根一；查找四之后，右图二三四均直接指向根一。箭头代表父指针，不代表原图道路。</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#475569"/></marker></defs>
+  <rect width="800" height="290" rx="12" fill="#fff"/>
+  <g font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif" fill="#172033" text-anchor="middle">
+    <text x="400" y="30" font-size="20" font-weight="700">路径压缩：父指针变短，集合不变</text>
+    <rect x="20" y="48" width="338" height="192" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <rect x="442" y="48" width="338" height="192" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text x="189" y="75" font-size="16" font-weight="700">查找前</text>
+    <text x="611" y="75" font-size="16" font-weight="700">find(4) 返回后</text>
+    <g stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <path d="M116 160L166 118"/><path d="M246 154L203 120"/><path d="M264 202L264 183"/>
+      <path d="M525 180L593 121"/><path d="M611 176V128"/><path d="M697 180L629 121"/>
+    </g>
+    <g stroke="#64748b" stroke-width="1.5" font-size="17">
+      <circle cx="188" cy="108" r="20" fill="#dbeafe"/><circle cx="100" cy="174" r="18" fill="#fff"/>
+      <circle cx="264" cy="166" r="18" fill="#fff"/><circle cx="264" cy="220" r="18" fill="#fff"/>
+      <circle cx="611" cy="108" r="20" fill="#dbeafe"/><circle cx="511" cy="194" r="18" fill="#fff"/>
+      <circle cx="611" cy="194" r="18" fill="#fff"/><circle cx="711" cy="194" r="18" fill="#fff"/>
+    </g>
+    <g font-size="17"><text x="188" y="114">1</text><text x="100" y="180">2</text><text x="264" y="172">3</text><text x="264" y="226">4</text>
+      <text x="611" y="114">1</text><text x="511" y="200">2</text><text x="611" y="200">3</text><text x="711" y="200">4</text></g>
+    <g font-size="13" fill="#334155"><text x="261" y="108">根自指</text><text x="684" y="108">根自指</text></g>
+    <text x="400" y="136" font-size="15">find(4)</text><path d="M370 153H429" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="400" y="267" font-size="15">箭头表示 parent；两边都是同一个集合 {1, 2, 3, 4}，代表元为 1</text>
+  </g>
+</svg>
