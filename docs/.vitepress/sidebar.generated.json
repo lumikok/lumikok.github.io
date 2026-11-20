@@ -7,7 +7,7 @@
   ],
   "/contents/essays/": [
     {
-      "text": "博客",
+      "text": "文章",
       "link": "/contents/essays/"
     },
     {
@@ -23,10 +23,6 @@
         {
           "text": "大一漫游 | 迷茫与探索交织的一年",
           "link": "/contents/essays/thoughts/我的大一漫游"
-        },
-        {
-          "text": "小记录 | 节点记录",
-          "link": "/contents/essays/thoughts/成长记录"
         },
         {
           "text": "日常思考 | 寻我",
@@ -53,15 +49,9 @@
       "link": "/contents/journal/"
     }
   ],
-  "/contents/journey/": [
-    {
-      "text": "成长足迹",
-      "link": "/contents/journey/"
-    }
-  ],
   "/contents/notes/": [
     {
-      "text": "知识库",
+      "text": "笔记",
       "link": "/contents/notes/"
     },
     {
@@ -313,6 +303,16 @@
           ]
         },
         {
+          "text": "dp",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "多重背包",
+              "link": "/contents/notes/algorithms/dp/01_多重背包"
+            }
+          ]
+        },
+        {
           "text": "图论",
           "collapsed": true,
           "items": [
@@ -333,6 +333,16 @@
             {
               "text": "快速幂",
               "link": "/contents/notes/algorithms/math/快速幂"
+            }
+          ]
+        },
+        {
+          "text": "school review",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "数据结构（C 语言）",
+              "link": "/contents/notes/algorithms/school-review/数据结构-review"
             }
           ]
         },
@@ -1010,6 +1020,10 @@
     {
       "text": "差分",
       "link": "/contents/problems/difference"
+    },
+    {
+      "text": "动态规划",
+      "link": "/contents/problems/dp"
     },
     {
       "text": "线性动态规划",
