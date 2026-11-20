@@ -174,11 +174,10 @@ export default defineConfig({
     // },
     nav: [
       { text: "首页", link: "/" },
-      { text: "博客", link: "/contents/essays/" },
-      { text: "知识库", link: "/contents/notes/" },
+      { text: "文章", link: "/contents/essays/" },
+      { text: "笔记", link: "/contents/notes/" },
       { text: "项目", link: "/contents/projects/" },
       { text: "竞赛", link: "/contents/competitions/" },
-      { text: "足迹", link: "/contents/journey/" },
       { text: "关于我", link: "/about/" },
     ],
     socialLinks: [

@@ -1,9 +1,9 @@
 ---
-title: 知识库
+title: 笔记
 description: 按技术领域组织的长期知识笔记
 ---
 
-# 知识库
+# 笔记
 
 这里收录可持续维护的主题笔记。学习过程中的日期记录已单独归入[学习日志](/contents/journal/)，练习题归入[题解](/contents/problems/)。
 
