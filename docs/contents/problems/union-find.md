@@ -5,7 +5,7 @@ tags:
 ---
 # 并查集
 
-代表元、路径压缩与按大小合并的共用机制见[并查集](../notes/algorithms/data-structures/并查集.md)。本页保留具体题目的建模与实现差异。
+代表元、路径压缩与按大小合并的共用机制见[并查集](../notes/algorithms/data-structures/12_并查集.md)。本页保留具体题目的建模与实现差异。
 
 ## P2097 资料分发 1
 
@@ -70,7 +70,7 @@ int main() {
 
 先检查初始状态：`n == 1` 时没有修任何道路也已满足目标，答案为 `0`。若只在读入一条道路后检查，就可能误把那条路的修复时间作为答案。重复边和自环不会减少连通块数。
 
-下面从训练文件 `01_date/2026-11/P1111.cpp` 提取为函数，使用[概念页的 `DSU` 类](../notes/algorithms/data-structures/并查集.md)。原 `Node` 改名为 `Road`，原 `cnt` 由 `DSU` 维护，将未连通的输出统一放在循环结束后；核心排序、合并和初始边界保持一致。
+下面从训练文件 `01_date/2026-11/P1111.cpp` 提取为函数，使用[概念页的 `DSU` 类](../notes/algorithms/data-structures/12_并查集.md)。原 `Node` 改名为 `Road`，原 `cnt` 由 `DSU` 维护，将未连通的输出统一放在循环结束后；核心排序、合并和初始边界保持一致。
 
 ```cpp
 #include <algorithm>

@@ -169,38 +169,6 @@
           "collapsed": true,
           "items": [
             {
-              "text": "数组",
-              "collapsed": true,
-              "items": [
-                {
-                  "text": "数组",
-                  "link": "/contents/notes/algorithms/data-structures/array/数组"
-                }
-              ]
-            },
-            {
-              "text": "二叉树",
-              "collapsed": true,
-              "items": [
-                {
-                  "text": "二叉树",
-                  "link": "/contents/notes/algorithms/data-structures/binary-tree/01_二叉树"
-                },
-                {
-                  "text": "二叉树遍历",
-                  "link": "/contents/notes/algorithms/data-structures/binary-tree/02_二叉树遍历"
-                },
-                {
-                  "text": "二叉树数组表示",
-                  "link": "/contents/notes/algorithms/data-structures/binary-tree/03_二叉树数组表示"
-                },
-                {
-                  "text": "二叉搜索树",
-                  "link": "/contents/notes/algorithms/data-structures/binary-tree/04_二叉搜索树"
-                }
-              ]
-            },
-            {
               "text": "基础知识",
               "collapsed": true,
               "items": [
@@ -219,54 +187,20 @@
               ]
             },
             {
-              "text": "图",
-              "collapsed": true,
-              "items": [
-                {
-                  "text": "图",
-                  "link": "/contents/notes/algorithms/data-structures/graph/图"
-                }
-              ]
+              "text": "数组",
+              "link": "/contents/notes/algorithms/data-structures/02_数组"
             },
             {
-              "text": "哈希表",
-              "collapsed": true,
-              "items": [
-                {
-                  "text": "哈希表",
-                  "link": "/contents/notes/algorithms/data-structures/hash-table/哈希表"
-                }
-              ]
-            },
-            {
-              "text": "堆",
-              "collapsed": true,
-              "items": [
-                {
-                  "text": "堆",
-                  "link": "/contents/notes/algorithms/data-structures/heap/堆"
-                }
-              ]
-            },
-            {
-              "text": "链表",
-              "collapsed": true,
-              "items": [
-                {
-                  "text": "链表（Linked List）",
-                  "link": "/contents/notes/algorithms/data-structures/linked-list/链表"
-                }
-              ]
+              "text": "链表（Linked List）",
+              "link": "/contents/notes/algorithms/data-structures/03_链表"
             },
             {
               "text": "列表",
-              "collapsed": true,
-              "items": [
-                {
-                  "text": "列表",
-                  "link": "/contents/notes/algorithms/data-structures/list/列表"
-                }
-              ]
+              "link": "/contents/notes/algorithms/data-structures/04_列表"
+            },
+            {
+              "text": "栈",
+              "link": "/contents/notes/algorithms/data-structures/05_栈"
             },
             {
               "text": "队列",
@@ -283,22 +217,42 @@
               ]
             },
             {
-              "text": "栈",
+              "text": "哈希表",
+              "link": "/contents/notes/algorithms/data-structures/07_哈希表"
+            },
+            {
+              "text": "二叉树",
               "collapsed": true,
               "items": [
                 {
-                  "text": "栈",
-                  "link": "/contents/notes/algorithms/data-structures/stack/栈"
+                  "text": "二叉树",
+                  "link": "/contents/notes/algorithms/data-structures/binary-tree/01_二叉树"
+                },
+                {
+                  "text": "二叉树遍历",
+                  "link": "/contents/notes/algorithms/data-structures/binary-tree/02_二叉树遍历"
+                },
+                {
+                  "text": "二叉搜索树",
+                  "link": "/contents/notes/algorithms/data-structures/binary-tree/03_二叉搜索树"
                 }
               ]
             },
             {
-              "text": "并查集",
-              "link": "/contents/notes/algorithms/data-structures/并查集"
+              "text": "堆",
+              "link": "/contents/notes/algorithms/data-structures/09_堆"
             },
             {
               "text": "有序集合与邻居查询",
-              "link": "/contents/notes/algorithms/data-structures/有序集合"
+              "link": "/contents/notes/algorithms/data-structures/10_有序集合"
+            },
+            {
+              "text": "图",
+              "link": "/contents/notes/algorithms/data-structures/11_图"
+            },
+            {
+              "text": "并查集",
+              "link": "/contents/notes/algorithms/data-structures/12_并查集"
             }
           ]
         },
