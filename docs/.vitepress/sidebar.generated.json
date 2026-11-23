@@ -55,11 +55,11 @@
       "link": "/contents/notes/"
     },
     {
-      "text": "AI 与 Agent",
+      "text": "AI | Agents",
       "collapsed": false,
       "items": [
         {
-          "text": "大模型与 Agent",
+          "text": "Agents",
           "collapsed": true,
           "items": [
             {
@@ -85,7 +85,7 @@
           ]
         },
         {
-          "text": "deep learning",
+          "text": "深度学习",
           "collapsed": true,
           "items": [
             {
@@ -303,12 +303,16 @@
           ]
         },
         {
-          "text": "dp",
+          "text": "动态规划",
           "collapsed": true,
           "items": [
             {
               "text": "多重背包",
-              "link": "/contents/notes/algorithms/dp/01_多重背包"
+              "link": "/contents/notes/algorithms/dp/03_多重背包"
+            },
+            {
+              "text": "分组背包 | 0-1 背包扩展",
+              "link": "/contents/notes/algorithms/dp/04_分组背包"
             }
           ]
         },
@@ -323,7 +327,7 @@
           ]
         },
         {
-          "text": "数学基础",
+          "text": "数论",
           "collapsed": true,
           "items": [
             {
@@ -337,7 +341,7 @@
           ]
         },
         {
-          "text": "school review",
+          "text": "课内复习",
           "collapsed": true,
           "items": [
             {
@@ -767,10 +771,6 @@
           "text": "Python",
           "collapsed": true,
           "items": [
-            {
-              "text": "本笔记记录的内容",
-              "link": "/contents/notes/languages/python/00_前言"
-            },
             {
               "text": "数据容器",
               "collapsed": true,
