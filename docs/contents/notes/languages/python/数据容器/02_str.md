@@ -5,7 +5,7 @@
 - **定义**：字符串是字符的容器，类似于 `C++` 中的 `string` 类，可存储任意数量的字符。
 - **特性**：不可变性（**无法修改**），有序性，可迭代性。
 - **访问方式**：与 `list` 一样，下标访问
-- **字符串的切片**：与 [[01_list#^b2816|`list`]] 一样
+- **字符串的切片**：与 [`list`](https://docs.python.org/3/library/stdtypes.html#common-sequence-operations) 一样
 
 ## 常用方法
 
