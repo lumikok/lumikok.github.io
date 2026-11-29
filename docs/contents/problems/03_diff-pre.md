@@ -1,8 +1,12 @@
 ---
-title: 差分
+order: 30
+title: 前缀和与差分
+tags:
+  - 题解
+  - 前缀和
+  - 差分
 ---
-
-# 差分
+# 前缀和与差分
 
 ## CF295A Greg and Array：先统计操作次数
 

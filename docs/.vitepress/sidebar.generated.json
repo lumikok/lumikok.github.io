@@ -261,6 +261,10 @@
           "collapsed": true,
           "items": [
             {
+              "text": "DP 状态设计与初始化",
+              "link": "/contents/notes/algorithms/dp/00_状态设计与初始化"
+            },
+            {
               "text": "多重背包",
               "link": "/contents/notes/algorithms/dp/03_多重背包"
             },
@@ -427,6 +431,10 @@
                 {
                   "text": "前缀和与差分的联系",
                   "link": "/contents/notes/algorithms/techniques/preprocessing/03_前缀和与差分的联系"
+                },
+                {
+                  "text": "离散化",
+                  "link": "/contents/notes/algorithms/techniques/preprocessing/04_离散化"
                 }
               ]
             },
@@ -437,10 +445,6 @@
             {
               "text": "回溯算法",
               "link": "/contents/notes/algorithms/techniques/02_回溯算法"
-            },
-            {
-              "text": "状态与转移",
-              "link": "/contents/notes/algorithms/techniques/03_状态与转移"
             }
           ]
         }
@@ -960,64 +964,60 @@
       "link": "/contents/problems/"
     },
     {
-      "text": "广度优先搜索",
-      "link": "/contents/problems/bfs"
-    },
-    {
-      "text": "二分查找",
-      "link": "/contents/problems/binary-search"
-    },
-    {
-      "text": "深度优先搜索",
-      "link": "/contents/problems/dfs"
-    },
-    {
-      "text": "差分",
-      "link": "/contents/problems/difference"
-    },
-    {
-      "text": "动态规划",
-      "link": "/contents/problems/dp"
-    },
-    {
-      "text": "线性动态规划",
-      "link": "/contents/problems/dynamic-programming"
-    },
-    {
-      "text": "哈希统计",
-      "link": "/contents/problems/hash"
-    },
-    {
-      "text": "有序集合",
-      "link": "/contents/problems/ordered-set"
+      "text": "栈",
+      "link": "/contents/problems/01_stack"
     },
     {
       "text": "队列",
-      "link": "/contents/problems/queue"
+      "link": "/contents/problems/02_queue"
     },
     {
-      "text": "状态模拟",
-      "link": "/contents/problems/simulation"
+      "text": "前缀和与差分",
+      "link": "/contents/problems/03_diff-pre"
     },
     {
-      "text": "滑动窗口",
-      "link": "/contents/problems/sliding-window"
+      "text": "哈希统计",
+      "link": "/contents/problems/04_hash"
     },
     {
       "text": "排序",
-      "link": "/contents/problems/sorting"
+      "link": "/contents/problems/05_sorting"
     },
     {
-      "text": "栈",
-      "link": "/contents/problems/stack"
+      "text": "二分查找",
+      "link": "/contents/problems/06_binary-search"
     },
     {
-      "text": "题解模板",
-      "link": "/contents/problems/template"
+      "text": "有序集合",
+      "link": "/contents/problems/07_ordered-set"
+    },
+    {
+      "text": "滑动窗口",
+      "link": "/contents/problems/08_sliding-window"
+    },
+    {
+      "text": "模拟",
+      "link": "/contents/problems/09_simulation"
+    },
+    {
+      "text": "深度优先搜索",
+      "link": "/contents/problems/10_dfs"
+    },
+    {
+      "text": "广度优先搜索",
+      "link": "/contents/problems/11_bfs"
+    },
+    {
+      "text": "动态规划",
+      "link": "/contents/problems/12_dp"
     },
     {
       "text": "并查集",
-      "link": "/contents/problems/union-find"
+      "link": "/contents/problems/13_union-find"
+    },
+    {
+      "text": "堆",
+      "link": "/contents/problems/14_heap"
     }
   ],
   "/contents/projects/": [
