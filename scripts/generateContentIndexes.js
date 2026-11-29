@@ -224,16 +224,25 @@ function categoryList(items) {
 }
 
 function featuredList(items, type) {
-  if (!items.length) return "暂无内容。";
+  if (!items.length) return "<p>暂无内容。</p>";
   return [
-    '<div class="featured-links">',
-    ...items.map((item, index) => {
-      const number = String(index + 1).padStart(2, "0");
-      const summary =
-        type === "project" ? projectSummary(item) : `${item.category.title}　${item.description}`;
-      return `  <a href="${item.link}"><span class="featured-links__index">${number}</span><span><strong>${escapeHtml(item.title)}</strong><small>${escapeHtml(summary)}</small></span></a>`;
+    '<ul class="paper-entries">',
+    ...items.map((item) => {
+      const title = escapeHtml(item.title);
+      const description = escapeHtml(item.description);
+      const category = escapeHtml(item.category.title);
+      if (type === "project") {
+        return [
+          "  <li><details>",
+          `    <summary><strong>${title}</strong><span>${category}</span><i aria-hidden="true"></i></summary>`,
+          `    <p>${description}</p>`,
+          `    <a class="paper-link" href="${item.link}">项目详情<span class="visually-hidden"> · ${title}</span></a>`,
+          "  </details></li>",
+        ].join("\n");
+      }
+      return `  <li><a class="paper-entries__article" href="${item.link}"><strong>${title}</strong><span>${category}</span><small>${description}</small></a></li>`;
     }),
-    "</div>",
+    "</ul>",
   ].join("\n");
 }
 

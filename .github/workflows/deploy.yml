@@ -36,19 +36,13 @@ jobs:
         with:
           node-version: ${{ matrix.node-version }}
 
-      - uses: pnpm/action-setup@v3
-        name: Install pnpm
-        with:
-          version: 8
-          run_install: false
-
       - name: Install dependencies
-        run: pnpm install --no-frozen-lockfile
+        run: npm ci
 
       - name: Build blog project
         run: |
           echo ${{ github.workspace }}
-          pnpm build
+          npm run build
 
       # 关键修改：直接上传构建产物，不再使用 Jekyll
       - name: Upload artifact

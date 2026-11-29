@@ -1,51 +1,77 @@
 ---
 layout: home
-
-hero:
-  name: lumikok
-  text: 在学习，也在实践
-  tagline: 一名计算机专业学生。这里记录我的知识、项目、思考与成长。
-  image:
-    src: /logo.jpg
-    alt: lumikok
-  actions:
-    - theme: brand
-      text: 查看项目
-      link: /contents/projects/
-    - theme: alt
-      text: 浏览笔记
-      link: /contents/notes/
+markdownStyles: false
+pageClass: paper-home-page
 ---
 
-## 探索本站
-
-<nav class="editorial-index editorial-index--home" aria-label="主要内容">
-  <a class="editorial-entry" href="/contents/projects/"><span class="editorial-entry__index">01</span><span class="editorial-entry__body"><strong>项目</strong><small>从真实需求出发，记录个人产品、学习项目与技术实验。</small></span><span class="editorial-entry__arrow" aria-hidden="true">↗</span></a>
-  <a class="editorial-entry" href="/contents/notes/"><span class="editorial-entry__index">02</span><span class="editorial-entry__body"><strong>笔记</strong><small>按主题沉淀可持续查阅和复习的计算机知识。</small></span><span class="editorial-entry__arrow" aria-hidden="true">↗</span></a>
-  <a class="editorial-entry" href="/contents/essays/"><span class="editorial-entry__index">03</span><span class="editorial-entry__body"><strong>文章</strong><small>记录阅读感受、实践复盘与日常随想。</small></span><span class="editorial-entry__arrow" aria-hidden="true">↗</span></a>
-</nav>
-
-## 当前关注
-
-- [Agent 工程实验](/contents/projects/labs/agent-engineering-lab)：真实模型请求、结构化结果和只读工具调用。
-- [AI Learning Lab](/contents/projects/labs/ai-learning-lab)：用 NumPy 写回归和两层网络，在 Iris 数据上比较训练与验证结果。
-- 继续练算法，把需要复习的方法和错误整理到[笔记](/contents/notes/)与[题解](/contents/problems/)。
-
-## 项目精选
-
+<div class="paper-landing">
+<section class="paper-intro" aria-labelledby="home-title">
+  <div class="paper-intro__copy">
+    <h1 id="home-title">lumikok<span aria-hidden="true">.</span></h1>
+    <p class="paper-intro__line">在学习，也在<span>实践</span></p>
+    <p class="paper-intro__bio">我是一名计算机专业学生，关注 AI 工程与软件开发。这里记录我做过的项目、技术实验，以及值得回头读的笔记。</p>
+    <div class="paper-actions">
+      <a class="paper-button" href="#work">看精选项目</a>
+      <a class="paper-link" href="/contents/notes/">读学习笔记</a>
+    </div>
+  </div>
+  <div class="paper-intro__art" aria-hidden="true"></div>
+</section>
+<section class="paper-section" id="work" aria-labelledby="项目精选">
+  <div class="paper-section__heading">
+    <h2 id="项目精选">项目精选</h2>
+    <a class="paper-link" href="/contents/projects/">全部项目</a>
+  </div>
+  <div class="paper-section__body">
 <!-- AUTO-CONTENT:HOME-PROJECTS:START -->
-<div class="featured-links">
-  <a href="/contents/projects/personal/learntrace"><span class="featured-links__index">01</span><span><strong>拾光 LearnTrace</strong><small>个人产品 · Vibe Coding　为学习记录、周复盘与成长节点设计的本地应用。</small></span></a>
-  <a href="/contents/projects/learning/tally-book"><span class="featured-links__index">02</span><span><strong>FastAPI 记账本</strong><small>学习项目　作为 FastAPI 与基础前端的学习载体，连接接口、数据库、页面和统计图表。</small></span></a>
-</div>
+<ul class="paper-entries">
+  <li><details>
+    <summary><strong>拾光 LearnTrace</strong><span>个人产品</span><i aria-hidden="true"></i></summary>
+    <p>为学习记录、周复盘与成长节点设计的本地应用。</p>
+    <a class="paper-link" href="/contents/projects/personal/learntrace">项目详情<span class="visually-hidden"> · 拾光 LearnTrace</span></a>
+  </details></li>
+  <li><details>
+    <summary><strong>FastAPI 记账本</strong><span>学习项目</span><i aria-hidden="true"></i></summary>
+    <p>作为 FastAPI 与基础前端的学习载体，连接接口、数据库、页面和统计图表。</p>
+    <a class="paper-link" href="/contents/projects/learning/tally-book">项目详情<span class="visually-hidden"> · FastAPI 记账本</span></a>
+  </details></li>
+</ul>
 <!-- AUTO-CONTENT:HOME-PROJECTS:END -->
-
-## 最近文章
-
+  </div>
+</section>
+<section class="paper-section" id="writing" aria-labelledby="最近文章">
+  <div class="paper-section__heading">
+    <h2 id="最近文章">最近文章</h2>
+    <a class="paper-link" href="/contents/essays/">全部文章</a>
+  </div>
+  <div class="paper-section__body">
 <!-- AUTO-CONTENT:HOME-ESSAYS:START -->
-<div class="featured-links">
-  <a href="/contents/essays/thoughts/%E5%AF%B9%E6%88%91%E7%9A%84%E6%80%9D%E8%80%83"><span class="featured-links__index">01</span><span><strong>日常思考 | 寻我</strong><small>思考　对学习节奏、休息与记录的思考，以及为自己留下调整空间的尝试。</small></span></a>
-  <a href="/contents/essays/thoughts/%E6%88%91%E7%9A%84%E5%A4%A7%E4%B8%80%E6%BC%AB%E6%B8%B8"><span class="featured-links__index">02</span><span><strong>大一漫游 | 迷茫与探索交织的一年</strong><small>思考　回望大一的迷茫、尝试与学习经历，以及在探索中保留选择的想法。</small></span></a>
-  <a href="/contents/essays/reading/Teach%20Yourself%20Programming%20in%20Ten%20Years%20%E8%AF%BB%E5%90%8E%E6%84%9F"><span class="featured-links__index">03</span><span><strong>《Teach Yourself Programming in Ten Years》读后感</strong><small>阅读　关于长期实践、学习节奏和编程成长的思考。</small></span></a>
-</div>
+<ul class="paper-entries">
+  <li><a class="paper-entries__article" href="/contents/essays/thoughts/%E5%AF%B9%E6%88%91%E7%9A%84%E6%80%9D%E8%80%83"><strong>日常思考 | 寻我</strong><span>思考</span><small>对学习节奏、休息与记录的思考，以及为自己留下调整空间的尝试。</small></a></li>
+  <li><a class="paper-entries__article" href="/contents/essays/thoughts/%E6%88%91%E7%9A%84%E5%A4%A7%E4%B8%80%E6%BC%AB%E6%B8%B8"><strong>大一漫游 | 迷茫与探索交织的一年</strong><span>思考</span><small>回望大一的迷茫、尝试与学习经历，以及在探索中保留选择的想法。</small></a></li>
+  <li><a class="paper-entries__article" href="/contents/essays/reading/Teach%20Yourself%20Programming%20in%20Ten%20Years%20%E8%AF%BB%E5%90%8E%E6%84%9F"><strong>《Teach Yourself Programming in Ten Years》读后感</strong><span>阅读</span><small>关于长期实践、学习节奏和编程成长的思考。</small></a></li>
+</ul>
 <!-- AUTO-CONTENT:HOME-ESSAYS:END -->
+  </div>
+</section>
+<section class="paper-section" aria-labelledby="当前关注">
+  <div class="paper-section__heading">
+    <h2 id="当前关注">当前关注</h2>
+  </div>
+  <div class="paper-section__body paper-section__text">
+    <p>在 <a href="/contents/projects/labs/agent-engineering-lab">Agent Engineering Lab</a> 里尝试结构化结果和只读工具调用，在 <a href="/contents/projects/labs/ai-learning-lab">AI Learning Lab</a> 里用 NumPy 练习回归与神经网络。算法练习中值得复习的做法和错因，整理到<a href="/contents/notes/">笔记</a>和<a href="/contents/problems/">题解</a>。</p>
+  </div>
+</section>
+<section class="paper-section paper-contact" id="contact" aria-labelledby="contact-title">
+  <div class="paper-section__heading">
+    <h2 id="contact-title">关于与联系</h2>
+  </div>
+  <div class="paper-section__body paper-section__text">
+    <p>如果你也在做学习工具或 AI 工程实验，欢迎在 GitHub 交流。</p>
+    <div class="paper-actions">
+      <a class="paper-button" href="https://github.com/lumikok">GitHub</a>
+      <a class="paper-link" href="/about">关于我</a>
+    </div>
+  </div>
+</section>
+</div>

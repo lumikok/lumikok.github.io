@@ -50,25 +50,6 @@ const blogTheme = getThemeConfig({
       url: "https://lumikok.github.io/",
     },
   ],
-  // 页脚
-  footer: {
-    // message 字段支持配置为HTML内容，配置多条可以配置为数组
-    // message: '下面 的内容和图标都是可以修改的噢（当然本条内容也是可以隐藏的）',
-    copyright: "MIT License | lumikok © 2026",
-    // message 字段支持配置为字符串或字符串数组，下面使用数组同时展示访问量和运行时间
-    message:
-      '总访客数: <span id="vercount_value_site_uv">0</span> 人 &nbsp;|&nbsp; 网站已运行 <span id="site-runtime"></span>',
-
-    // 文章页
-    // icpRecord: {
-    //   name: '蜀ICP备19011724号',
-    //   link: 'https://beian.miit.gov.cn/'
-    // },
-    // securityRecord: {
-    //   name: '公网安备xxxxx',
-    //   link: 'https://www.beian.gov.cn/portal/index.do'
-    // },
-  },
   docMetaInsertSelector: "h1",
   docMetaInsertPosition: "after",
 

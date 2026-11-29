@@ -1,4 +1,5 @@
 import { defineConfig } from "vitepress";
+import katex from "katex";
 
 import {
   generateSidebar,
@@ -12,6 +13,7 @@ import { blogTheme } from "./blog-theme";
 
 const indexedContent = generateContentIndexes();
 const generatedSidebar = generateSidebar();
+const siteTitle = "lumikok";
 
 // 导入评论系统
 
@@ -27,9 +29,28 @@ export default defineConfig({
   extends: blogTheme,
   // base,
   lang: "zh-CN",
-  title: "lumikok",
+  title: siteTitle,
   description: "lumikok 的知识、项目、思考与成长记录",
   cleanUrls: true,
+  markdown: {
+    config(md) {
+      md.inline.ruler.after("escape", "inline_math", (state, silent) => {
+        if (state.src.charCodeAt(state.pos) !== 0x24) return false;
+        const match = /^\$(?!\s|\$)((?:\\.|[^\\$\n])+?)(?<!\s)\$(?![\d$])/.exec(
+          state.src.slice(state.pos, state.posMax),
+        );
+        if (!match) return false;
+
+        if (!silent) {
+          state.push("html_inline", "", 0).content = katex.renderToString(match[1], {
+            throwOnError: false,
+          });
+        }
+        state.pos += match[0].length;
+        return true;
+      });
+    },
+  },
   // Inbox 保存未分类、未成文的本地草稿，不生成公开页面。
   srcExclude: ["contents/Inbox/**", "contents/inbox/**"],
   transformPageData(pageData) {
@@ -61,7 +82,7 @@ export default defineConfig({
   // esbuild requires a mapped drive in the restricted Codex worktree. The
   // dedicated prebuild checker still validates every local Markdown link.
   ...(process.env.VITEPRESS_MAPPED_DRIVE === "true"
-    ? { ignoreDeadLinks: true }
+    ? { ignoreDeadLinks: true, buildConcurrency: 1 }
     : {}),
   vite: {
     ...(process.env.VITEPRESS_MAPPED_DRIVE === "true"
@@ -70,72 +91,23 @@ export default defineConfig({
     plugins: [sidebarWatcherPlugin()],
   },
   lastUpdated: true,
+  transformHtml(html) {
+    // Keep the browser tab name fixed without changing page titles used by the site.
+    return html.replace(/<title>[^<]*<\/title>/, `<title>${siteTitle}</title>`);
+  },
   // 详见：https://vitepress.dev/zh/reference/site-config#head
   head: [
-    [
-      "script",
-      {
-        // VitePress head attributes expect string values
-        async: "true",
-        src: "https://cn.vercount.one/js",
-      },
-    ],
-    [
-      "script",
-      {},
-      `
-    (function() {
-      // 请修改为你的真实建站日期 (年, 月-1, 日, 时, 分, 秒)
-      const startDate = new Date(2026, 4, 22, 0, 0, 0);
-      
-      function updateRuntime() {
-        const span = document.getElementById('site-runtime');
-        if (!span) return;
-        
-        const now = new Date();
-        const diff = now - startDate;
-        if (diff <= 0) {
-          span.innerText = '刚刚诞生';
-          return;
-        }
-        const seconds = Math.floor(diff / 1000) % 60;
-        const minutes = Math.floor(diff / (1000 * 60)) % 60;
-        const hours = Math.floor(diff / (1000 * 60 * 60)) % 24;
-        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-        let text = '';
-        if (days > 0) text += days + '天';
-        if (hours > 0) text += hours + '小时';
-        if (minutes > 0) text += minutes + '分钟';
-        if (seconds > 0) text += seconds + '秒';
-        span.innerText = text;
-      }
-      
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', function() {
-          updateRuntime();
-          setInterval(updateRuntime, 1000);
-        });
-      } else {
-        updateRuntime();
-        setInterval(updateRuntime, 1000);
-      }
-    })();
-    `,
-    ],
     ["link", { rel: "stylesheet", href: "/custom.css" }],
     [
       "meta",
       {
         "http-equiv": "Content-Security-Policy",
         content:
-          "script-src 'self' 'unsafe-eval' 'unsafe-inline' https://vercount.one https://cn.vercount.one;",
+          "script-src 'self' 'unsafe-eval' 'unsafe-inline';",
       },
     ],
 
-    // 配置网站的图标（显示在浏览器的 tab 上）
-    // ['link', { rel: 'icon', href: `${base}favicon.ico` }], // 修改了 base 这里也需要同步修改
-    ["link", { rel: "icon", href: "/icon.ico" }],
-    // 配置网站标签页的信息（显示在浏览器的 tab 上，并且固定展示）
+    ["link", { rel: "icon", type: "image/png", sizes: "64x64", href: "/lumikok-icon.png" }],
   ],
 
   themeConfig: {
@@ -163,9 +135,7 @@ export default defineConfig({
       },
     },
 
-    // 设置logo
-
-    logo: "/logo.jpg",
+    siteTitle: `<span class="paper-signature">${siteTitle}<span aria-hidden="true">.</span></span>`,
 
     // editLink: {
     //   pattern:
@@ -178,12 +148,13 @@ export default defineConfig({
       { text: "笔记", link: "/contents/notes/" },
       { text: "项目", link: "/contents/projects/" },
       { text: "竞赛", link: "/contents/competitions/" },
-      { text: "关于我", link: "/about/" },
+      { text: "关于", link: "/about/" },
     ],
     socialLinks: [
       {
         icon: "github",
         link: "https://github.com/lumikok",
+        ariaLabel: "GitHub",
       },
     ],
   },

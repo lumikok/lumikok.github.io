@@ -261,8 +261,8 @@
           "collapsed": true,
           "items": [
             {
-              "text": "DP 状态设计与初始化",
-              "link": "/contents/notes/algorithms/dp/00_状态设计与初始化"
+              "text": "DP 建模思路 | 处理技巧",
+              "link": "/contents/notes/algorithms/dp/00_建模思路与处理技巧"
             },
             {
               "text": "多重背包",
