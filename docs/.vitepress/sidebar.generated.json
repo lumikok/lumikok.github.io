@@ -280,7 +280,23 @@
           "items": [
             {
               "text": "欧拉回路",
-              "link": "/contents/notes/algorithms/graph-theory/欧拉回路"
+              "link": "/contents/notes/algorithms/graph-theory/01_欧拉回路"
+            },
+            {
+              "text": "拓扑排序",
+              "link": "/contents/notes/algorithms/graph-theory/02_拓扑排序"
+            },
+            {
+              "text": "Dijkstra",
+              "link": "/contents/notes/algorithms/graph-theory/03_Dijkstra"
+            },
+            {
+              "text": "Bellman-Ford",
+              "link": "/contents/notes/algorithms/graph-theory/04_Bellman-Ford"
+            },
+            {
+              "text": "Floyd",
+              "link": "/contents/notes/algorithms/graph-theory/05_Floyd"
             }
           ]
         },
@@ -321,12 +337,8 @@
               "link": "/contents/notes/algorithms/searching/02_二分查找"
             },
             {
-              "text": "二分查找插入点",
-              "link": "/contents/notes/algorithms/searching/03_二分查找插入点"
-            },
-            {
-              "text": "二分查找边界",
-              "link": "/contents/notes/algorithms/searching/04_二分查找边界"
+              "text": "二分答案",
+              "link": "/contents/notes/algorithms/searching/03_二分答案"
             },
             {
               "text": "最小可行值二分",
@@ -435,8 +447,16 @@
                 {
                   "text": "离散化",
                   "link": "/contents/notes/algorithms/techniques/preprocessing/04_离散化"
+                },
+                {
+                  "text": "读旧状态，写新状态",
+                  "link": "/contents/notes/algorithms/techniques/preprocessing/05_读旧状态-写新状态"
                 }
               ]
+            },
+            {
+              "text": "解题思想",
+              "link": "/contents/notes/algorithms/techniques/00_解题思想"
             },
             {
               "text": "滑动窗口",
@@ -1018,6 +1038,10 @@
     {
       "text": "堆",
       "link": "/contents/problems/14_heap"
+    },
+    {
+      "text": "拓扑排序",
+      "link": "/contents/problems/15_topological-sort"
     }
   ],
   "/contents/projects/": [

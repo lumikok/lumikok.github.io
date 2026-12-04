@@ -21,3 +21,4 @@ description: 按算法类型整理的练习题与解题思路
 - [动态规划](/contents/problems/12_dp)
 - [并查集](/contents/problems/13_union-find)
 - [堆](/contents/problems/14_heap)
+- [拓扑排序](/contents/problems/15_topological-sort)
