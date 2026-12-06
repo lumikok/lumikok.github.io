@@ -22,3 +22,4 @@ description: 按算法类型整理的练习题与解题思路
 - [并查集](/contents/problems/13_union-find)
 - [堆](/contents/problems/14_heap)
 - [拓扑排序](/contents/problems/15_topological-sort)
+- [最短路](/contents/problems/16_shortest-path)
