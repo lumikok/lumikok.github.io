@@ -297,6 +297,10 @@
             {
               "text": "Floyd",
               "link": "/contents/notes/algorithms/graph-theory/05_Floyd"
+            },
+            {
+              "text": "最小生成树",
+              "link": "/contents/notes/algorithms/graph-theory/06_最小生成树"
             }
           ]
         },
@@ -1042,6 +1046,10 @@
     {
       "text": "拓扑排序",
       "link": "/contents/problems/15_topological-sort"
+    },
+    {
+      "text": "最短路",
+      "link": "/contents/problems/16_shortest-path"
     }
   ],
   "/contents/projects/": [
