@@ -301,6 +301,10 @@
             {
               "text": "最小生成树",
               "link": "/contents/notes/algorithms/graph-theory/06_最小生成树"
+            },
+            {
+              "text": "二分图",
+              "link": "/contents/notes/algorithms/graph-theory/07_二分图"
             }
           ]
         },
@@ -315,16 +319,6 @@
             {
               "text": "快速幂",
               "link": "/contents/notes/algorithms/math/快速幂"
-            }
-          ]
-        },
-        {
-          "text": "课内复习",
-          "collapsed": true,
-          "items": [
-            {
-              "text": "数据结构（C 语言）",
-              "link": "/contents/notes/algorithms/school-review/数据结构-review"
             }
           ]
         },
